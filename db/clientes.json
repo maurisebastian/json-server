@@ -1,0 +1,12 @@
+{
+  "clientes": [
+    {
+      "nombre": "kiko",
+      "apellido": "lodeiro",
+      "dni": "123",
+      "fechaInicio": "2025-5-5",
+      "id": 1
+    }
+
+  ]
+}
